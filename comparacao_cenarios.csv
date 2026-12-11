@@ -1,0 +1,9 @@
+turbina,local,vento_medio_m_s,kwh_dia_medio,kwh_dia_min,kwh_dia_max,fator_capacidade_%,casas_atendidas,horas_desligada_mes
+Pequena 100 kW,Costeiro,7.6,1116.2,689.1,1377.9,46.5,210,0
+Pequena 100 kW,Interior,5.4,594.7,299.5,845.8,24.8,111,0
+"Grande 1,5 MW",Costeiro,7.6,15790.1,9689.1,19621.6,43.9,2978,0
+"Grande 1,5 MW",Interior,5.4,8239.2,4026.5,11738.6,22.9,1554,0
+Grande 3 MW,Costeiro,7.6,32568.8,20067.5,40298.6,45.2,6144,0
+Grande 3 MW,Interior,5.4,17172.9,8519.0,24488.3,23.9,3239,0
+Grande 10 MW,Costeiro,7.6,100004.5,59957.4,125006.8,41.7,18868,0
+Grande 10 MW,Interior,5.4,51327.2,24516.5,73206.9,21.4,9683,0
