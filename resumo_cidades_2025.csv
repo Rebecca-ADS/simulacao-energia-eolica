@@ -1,0 +1,4 @@
+cidade,altitude_m,temp_media_c,densidade_kg_m3,vento_medio_m_s,geracao_anual_MWh,kwh_dia_medio,fator_capacidade_%,casas_atendidas_media,dias_atendeu_2500_casas,dias_no_ano
+Natal (RN) - litoral,20.0,26.2,1.165,6.6,3252.7,8911.4,24.8,1680,63,365
+João Câmara (RN) - polo eólico,143.0,26.0,1.149,7.2,4124.0,11298.6,31.4,2131,126,365
+Campinas (SP) - interior,693.0,21.7,1.093,4.9,1778.3,4871.9,13.5,918,19,365
