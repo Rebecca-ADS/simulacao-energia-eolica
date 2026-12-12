@@ -74,3 +74,41 @@ Uma turbina eólica transforma a **energia do movimento do vento** (energia cin�
 ### Por que a turbina desliga com vento forte?
 
 Com ventos muito fortes (acima de cerca de 25 m/s, ou 90 km/h), o **controle de passo** gira as pás para que deixem de "pegar" vento, e um freio trava o rotor. Isso protege a estrutura contra danos. Depois que o vento diminui, a turbina volta a operar sozinha.
+
+---
+
+# Parte 2: Simulação com dados reais de vento
+
+Na parte 1, o vento era sorteado. Na parte 2 (`Projeto_parte2.py`), a simulação usa o **vento real, hora a hora, de todo o ano de 2025** em três cidades:
+
+- **Natal (RN)**, no litoral
+- **João Câmara (RN)**, um dos maiores polos eólicos do Brasil
+- **Campinas (SP)**, no interior do Sudeste, para comparação
+
+## Fonte dos dados
+
+[Open-Meteo](https://open-meteo.com/), baseada na reanálise **ERA5** do centro europeu ECMWF: vento a 100 m de altura e temperatura, hora a hora.
+
+## Densidade do ar real
+
+A densidade do ar deixou de ser fixa (1,225 kg/m³) e passou a ser calculada a cada hora, com a altitude do local e a temperatura real:
+
+- **Pressão:** P = e^(−1,185 × 10⁻⁴ × h)
+- **Densidade:** ρ = P × 28,97 / (1000 × 8,206 × 10⁻⁵ × T)
+
+Lugares mais altos e mais quentes têm ar menos denso, e a turbina gera menos com o mesmo vento.
+
+## Resultado
+
+![Geração mensal com vento real](geracao_mensal_2025.png)
+
+**Principais conclusões:**
+
+- **Safra dos ventos:** no Rio Grande do Norte, a geração é baixa no primeiro semestre e dispara de julho a outubro.
+- **O local faz muita diferença:** com a mesma turbina, João Câmara gerou mais que Natal em todos os meses, e as duas ficaram bem acima de Campinas.
+- **Intermitência sazonal:** a turbina só supera o consumo de 2.500 casas nos meses de mais vento. No resto do ano, seria preciso outra fonte de apoio.
+- **Complementaridade com as hidrelétricas:** a época de mais vento no Nordeste coincide com o período seco, quando os reservatórios estão mais baixos.
+
+## Limitação
+
+Os dados de reanálise têm resolução de cerca de 25 km e suavizam o relevo. Parques eólicos reais ficam em pontos escolhidos (chapadas, serras), onde o vento é mais forte, e por isso tendem a gerar mais do que esta simulação.
