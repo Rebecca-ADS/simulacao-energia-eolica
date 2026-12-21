@@ -1,0 +1,29 @@
+## As perguntas sobre a análise
+
+Uma forma útil de organizar um projeto de dados é pelas quatro perguntas da análise: **o que aconteceu**, **isso vale para o todo**, **o que vai acontecer** e **o que devemos fazer**. Cada uma corresponde a um tipo de análise. Veja onde este projeto se encaixa em cada uma.
+
+### O que aconteceu? (análise descritiva)
+
+É a parte mais forte do projeto.
+
+- **Parte 2:** a geração mês a mês com o vento real de 2025 mostrou a "safra dos ventos": geração baixa no primeiro semestre e alta de julho a outubro.
+- **Parte 3:** 1.479 aerogeradores, 139 parques, 82% em operação e cerca de 4,25 GW de potência no raio de 20 km.
+- Foi também na etapa descritiva que apareceu o **outlier**: 9 torres cadastradas em kW, com um máximo de 6.750 "MW". Olhar a mediana, o máximo e o desvio padrão antes de somar evitou um resultado errado.
+
+### Isso vale para o todo? (análise inferencial)
+
+- As 1.479 torres **não são uma amostra**: são **todas** as torres do raio de 20 km, segundo a ANEEL. Os números da parte 3 descrevem a população inteira e não precisam de inferência.
+- O passo inferencial do projeto está na **estimativa de geração**: o fator de capacidade de **uma turbina simulada num único ponto** (31,4%) foi aplicado à região inteira. É uma generalização simplificada, e por isso aparece nas limitações.
+- **Correlação não é causalidade:** "as torres ficam onde venta mais" é uma hipótese razoável, mas só poderia ser confirmada cruzando as torres com um mapa de vento.
+
+### O que vai acontecer? (análise preditiva)
+
+- As **266 torres fora de operação** indicam a capacidade que ainda pode entrar no sistema na região.
+- A simulação da parte 2 usou **um único ano** (2025). Uma previsão confiável da geração precisaria de vários anos de dados e de um **intervalo de incerteza**, porque o vento varia de um ano para o outro.
+
+### O que devemos fazer? (análise prescritiva)
+
+- **Onde instalar novos parques:** cruzar vento, relevo, linhas de transmissão e áreas livres para montar um mapa de aptidão (ver próximos passos).
+- **Como lidar com a intermitência:** a parte 2 mostrou que a eólica sozinha não atende o consumo o ano todo, mas se complementa com as hidrelétricas, porque a época de mais vento no Nordeste coincide com o período seco.
+
+**Resumo:** hoje o projeto é forte na análise **descritiva**, tem uma inferência **simplificada e assumida**, e os próximos passos apontam para as análises **preditiva** e **prescritiva**.
